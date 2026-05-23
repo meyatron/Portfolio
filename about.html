@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <title>About - Jermae</title>
+
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<script>
+
+function openPopup(id){
+    document.getElementById(id).style.display = "flex";
+}
+
+function closePopup(id){
+    document.getElementById(id).style.display = "none";
+}
+
+</script>
+
+<body>
+
+<nav class="navbar">
+
+  <div class="logo">MAE</div>
+
+  <ul class="nav-links">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="works.html">WORKS</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+  </ul>
+
+</nav>
+
+ <!-- ABOUT -->
+
+  <section class="about" id="about">
+    <div class="about-left">
+
+      <!-- ABOUT -->
+<section class="about-reference">
+
+    <h1 class="about-title">About Me</h1>
+
+    <div class="about-wrapper">
+
+        <!-- LEFT -->
+        <div class="about-images">
+
+            <img src="download__1_-removebg-preview.png" class="photo-back">
+            <img src="9cd0991f-4b1c-459b-b02a-8975d8c64c7a-removebg-preview.png" class="photo-front">
+
+            <div class="mae-card" onclick="openPopup('personal-popup')">
+                <h3>MAE</h3>
+            
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+          <div class="about-content"> 
+            <p class="intro"> Hi! I’m Jermae - a video artist, beginner innovator and visual designer. I am passionate about creating creative digital projects and exploring new technology. I enjoy combining design, storytelling, and tech to build ideas that are both artistic and functional. As I continue learning and improving my skills, I aim to create projects that inspire, entertain, and make an impact.
+               </p> 
+            <p class="intro"> I’ve enjoyed being involved in video production since high school up to now, where I discovered my passion for creativity, storytelling, and visual content. Through making videos, I’ve learned how to express ideas, connect with people, and continuously improve my artistic and technical skills.
+               </p>
+             <p class="intro"> I also enjoy exploring new ideas and experimenting with technology to create projects that are both creative and meaningful. Through these experiences, I continue to improve my artistic, technical, and problem-solving skills.
+               </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= POPUPS ================= -->
+
+<!-- PERSONAL -->
+<div class="popup" id="personal-popup"> 
+  <div class="popup-content"> 
+    <span class="close" onclick="closePopup('personal-popup')"> &times;
+       </span>
+        <h2>Personal Info</h2> 
+        <div class="popup-info"> 
+          <div class="popup-box"> 
+            <span>Full Name</span>
+             <h4> Jermae Khate Alcantara Silang </h4> 
+            </div>
+             <div class="popup-box"> 
+              <span>Nickname</span> 
+              <h4> Mae </h4> 
+            </div> 
+            <div class="popup-box">
+               <span>Age</span> 
+               <h4> 20 Years Old </h4>
+               </div> 
+               <div class="popup-box"> 
+                <span>Address</span> 
+                <h4> Bauan, Batangas, Philippines </h4>
+  </div>
+</div>
+
+    </div>
+
+</div>
+
+  </section>
+
+</body>
+</html>
